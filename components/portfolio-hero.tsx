@@ -28,8 +28,8 @@ export default function PortfolioHero() {
 
   const handleDownloadCV = () => {
     const link = document.createElement("a")
-    link.href = "/cv/CV.pdf"
-    link.download = "CV_BaggazLangitRomdoni.pdf"
+    link.href = "/cv/CV_Baggaz-Langit-Romdoni.pdf"
+    link.download = ""
     document.body.appendChild(link)
     link.click()
     document.body.removeChild(link)
