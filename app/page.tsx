@@ -6,11 +6,11 @@ import { Timeline } from "@/components/ui/timeline"
 import { motion } from "framer-motion"
 import SmoothScrollHero from "@/components/ui/smooth-scroll-hero"
 import { TechStackCarousel } from "@/components/ui/tech-stack-carousel"
-import { Mail, Github, MapPin } from "lucide-react"
+import { Mail, Github, MapPin, Instagram } from "lucide-react"
 
 export default function Page() {
   const tentangSaya =
-    "Game & Software Developer | C# • C++ • Godot Engine Pengembang perangkat lunak berlatar belakang Pengembangan Gim dengan fondasi logika dan algoritma yang kuat. Berfokus pada pembangunan gim interaktif dan aplikasi bisnis yang efisien."
+    "Pengembang perangkat lunak berlatar belakang Pengembangan Gim dengan fondasi logika, pemrograman berorientasi objek (OOP), dan algoritma yang kuat. Berfokus pada pembangunan gim interaktif 2D/3D serta pengembangan aplikasi desktop yang efisien. Memiliki ketertarikan tinggi pada arsitektur sistem perangkat lunak, integrasi basis data, dan optimalisasi performa program."
 
 
 
@@ -26,7 +26,7 @@ export default function Page() {
     },
     {
       id: 2,
-      image: "/placeholder.svg",
+      image: "/images/game-2d.png",
       alt: "Game 2D Godot Engine",
       title: "Pengembangan Game 2D Godot Engine",
       description:
@@ -243,7 +243,7 @@ export default function Page() {
       {/* Contact Bar */}
       <footer className="relative bg-gray-900 border-t border-olive-300/20">
         <div className="container mx-auto px-6 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -279,6 +279,26 @@ export default function Page() {
                 className="text-white hover:text-gray-300 transition-colors duration-300 font-medium break-all"
               >
                 github.com/langitara
+              </a>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.15 }}
+              viewport={{ once: true }}
+              className="flex items-center justify-center md:justify-center gap-4"
+            >
+              <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+                <Instagram size={18} className="text-white" />
+              </div>
+              <a
+                href="https://www.instagram.com/langitr01/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white hover:text-gray-300 transition-colors duration-300 font-medium break-all"
+              >
+                instagram.com/langitr01
               </a>
             </motion.div>
 
